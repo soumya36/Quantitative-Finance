@@ -1,0 +1,43 @@
+================================================================================
+COMPREHENSIVE DIAGNOSTIC
+================================================================================
+
+[TEST 1] Testing module imports...
+  ✓ Module 1 imported successfully
+  ✓ Module 2 imported successfully
+  ✓ Module 3 imported successfully
+
+[TEST 2] Testing ticker loading from CSV...
+  ✓ Loaded 10 tickers: ['FIX', 'TSLA', 'CNP', 'DLTR', 'WMS', 'HAS', 'HIBB', 'RHI', 'TGT', 'WBA']
+
+[TEST 3] Testing data download for FIX...
+  ✓ Downloaded 5502 rows for FIX
+    Columns: [('Date', ''), ('Close', 'FIX'), ('High', 'FIX'), ('Low', 'FIX'), ('Open', 'FIX'), ('Volume', 'FIX')]
+    Date range: 2000-01-03 00:00:00 to 2021-11-11 00:00:00
+    Sample data:
+Price        Date     Close      High       Low      Open Volume
+Ticker                  FIX       FIX       FIX       FIX    FIX
+0      2000-01-03  5.662262  5.912805  5.511937  5.912805  76600
+1      2000-01-04  5.562046  5.762480  5.562046  5.612155  70200
+2      2000-01-05  5.612157  5.712374  5.562048  5.562048  45400
+
+[TEST 4] Testing data preprocessing...
+  ✓ Preprocessed data: 5502 rows
+    Columns after preprocessing: [('Date', ''), ('Close', 'FIX'), ('High', 'FIX'), ('Low', 'FIX'), ('Open', 'FIX'), ('Volume', 'FIX')]
+    Any NaN values: 0
+
+[TEST 5] Testing feature engineering...
+  ✗ Feature engineering FAILED: Cannot set a DataFrame with multiple columns to the single column BB_Upper
+Traceback (most recent call last):
+  File "/Users/som/Desktop/Georgia Tech/Semester-1/Design & Implementation of Systems/Homework/Interim Project 2/Solution/diagnostic.py", line 115, in <module>
+    df_features = feature_engineer.create_all_features(df_clean)
+  File "/Users/som/Desktop/Georgia Tech/Semester-1/Design & Implementation of Systems/Homework/Interim Project 2/Solution/Mohapatra_SoumyaRanjan_module1.py", line 568, in create_all_features
+    df_features = self.add_bollinger_bands(df_features)
+  File "/Users/som/Desktop/Georgia Tech/Semester-1/Design & Implementation of Systems/Homework/Interim Project 2/Solution/Mohapatra_SoumyaRanjan_module1.py", line 434, in add_bollinger_bands
+    df_features['BB_Upper'] = df_features['BB_Middle'] + (rolling_std * num_std)
+  File "/Users/som/Library/Python/3.9/lib/python/site-packages/pandas/core/frame.py", line 4312, in __setitem__
+    self._set_item_frame_value(key, value)
+  File "/Users/som/Library/Python/3.9/lib/python/site-packages/pandas/core/frame.py", line 4470, in _set_item_frame_value
+    raise ValueError(
+ValueError: Cannot set a DataFrame with multiple columns to the single column BB_Upper
+

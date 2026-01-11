@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corporate Bankruptcy Prediction Analysis</title>
+    <style>
+        @page {
+            size: letter;
+            margin: 0.3in 0.4in;
+        }
+        @media print {
+            .page-break { page-break-before: always; }
+            button { display: none; }
+            body { background: white; margin: 0; padding: 0; }
+            .page { 
+                box-shadow: none; 
+                margin: 0;
+                padding: 0;
+                page-break-after: always;
+            }
+            * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.2;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 10px;
+            background: #f5f5f5;
+            font-size: 8.5pt;
+        }
+        .page {
+            background: white;
+            padding: 18px;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #1e40af;
+            font-size: 17px;
+            margin: 0 0 3px 0;
+            border-bottom: 2px solid #1e40af;
+            padding-bottom: 3px;
+            line-height: 1.2;
+        }
+        h2 {
+            color: #2563eb;
+            font-size: 12px;
+            margin: 8px 0 3px 0;
+            line-height: 1.2;
+        }
+        h3 {
+            color: #3b82f6;
+            font-size: 10px;
+            margin: 5px 0 2px 0;
+            line-height: 1.2;
+        }
+        .subtitle {
+            color: #6b7280;
+            font-size: 9px;
+            margin: 0;
+            line-height: 1.2;
+        }
+        .box {
+            padding: 5px;
+            margin: 5px 0;
+            border-left: 2px solid #2563eb;
+            line-height: 1.2;
+        }
+        .highlight-box { background: #eff6ff; }
+        .warning-box { background: #fef2f2; border-left-color: #dc2626; }
+        .success-box { background: #f0fdf4; border-left-color: #16a34a; }
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 5px;
+            margin: 5px 0;
+        }
+        .stat-card {
+            background: #f9fafb;
+            padding: 5px;
+            border-radius: 3px;
+            text-align: center;
+            border: 1px solid #e5e7eb;
+        }
+        .stat-value {
+            font-size: 15px;
+            font-weight: bold;
+            color: #1e40af;
+            line-height: 1.1;
+        }
+        .stat-label {
+            font-size: 7.5px;
+            color: #6b7280;
+            margin-top: 2px;
+            line-height: 1.1;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 4px 0;
+            font-size: 7.5pt;
+            line-height: 1.1;
+        }
+        th, td {
+            border: 1px solid #e5e7eb;
+            padding: 2px 3px;
+            text-align: left;
+        }
+        th {
+            background: #f3f4f6;
+            font-weight: bold;
+        }
+        ul { margin: 2px 0; padding-left: 14px; line-height: 1.2; }
+        li { margin: 1px 0; }
+        p { margin: 2px 0; line-height: 1.2; }
+        .btn-print {
+            background: #2563eb;
+            color: white;
+            padding: 7px 14px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 11px;
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            z-index: 1000;
+        }
+        .btn-print:hover { background: #1e40af; }
+        strong { color: #1f2937; }
+        .compact { margin: 2px 0; }
+    </style>
+</head>
+<body>
+    <button class="btn-print" onclick="window.print()">🖨️ Print PDF</button>
+
+    <!-- PAGE 1 -->
+    <div class="page">
+        <h1>Corporate Bankruptcy Prediction Analysis</h1>
+        <p class="subtitle">8 Models Evaluated | Train: 1964-1990 (95,780) | Test: 1991-2020 (368,630 obs, 427 bankruptcies) | 640:1 imbalance</p>
+        
+        <div class="box highlight-box">
+            <p style="margin: 0;"><strong>Summary:</strong> XGBoost (0.8724) outperforms by 2%. Market signals (price: -21.44) dominate accounting (ROA: -2.59) by 8×. KNN failed (0.5884 AUC, 0% recall). Top 2 deciles capture 83.8% = 4.2:1 efficiency.</p>
+        </div>
+
+        <div class="stat-grid">
+            <div class="stat-card" style="background: #f0fdf4; border: 2px solid #16a34a;">
+                <div style="font-size: 8px; font-weight: bold; color: #16a34a;">BEST</div>
+                <div style="font-size: 12px; font-weight: bold;">XGBoost</div>
+                <div class="stat-value" style="color: #16a34a;">0.8724</div>
+            </div>
+            <div class="stat-card" style="background: #eff6ff; border: 2px solid #2563eb;">
+                <div style="font-size: 8px; font-weight: bold; color: #2563eb;">2ND</div>
+                <div style="font-size: 12px; font-weight: bold;">Random Forest</div>
+                <div class="stat-value" style="color: #2563eb;">0.8700</div>
+            </div>
+            <div class="stat-card" style="background: #fef2f2; border: 2px solid #dc2626;">
+                <div style="font-size: 8px; font-weight: bold; color: #dc2626;">FAIL</div>
+                <div style="font-size: 12px; font-weight: bold;">KNN</div>
+                <div class="stat-value" style="color: #dc2626;">0.5884</div>
+            </div>
+        </div>
+
+        <h2>Model Rankings</h2>
+        <table>
+            <tr><th>Rank</th><th>Model</th><th>AUC</th><th>Top 2 Deciles</th></tr>
+            <tr><td>1</td><td><strong>XGBoost</strong></td><td><strong>0.8724</strong></td><td>81.3%</td></tr>
+            <tr><td>2</td><td>Random Forest</td><td>0.8700</td><td>85.0%</td></tr>
+            <tr><td>3</td><td>Post-LASSO</td><td>0.8542</td><td>83.8%</td></tr>
+            <tr><td>4</td><td>Standard Logistic</td><td>0.8537</td><td>83.8%</td></tr>
+            <tr><td>5</td><td>Ridge</td><td>0.8519</td><td>83.6%</td></tr>
+            <tr><td>6</td><td>Survival RF</td><td>0.8500</td><td>82.0%</td></tr>
+            <tr><td>7</td><td>LightGBM</td><td>0.7657</td><td>60.0%</td></tr>
+            <tr style="background: #fef2f2;"><td>8</td><td>KNN</td><td>0.5884</td><td>—</td></tr>
+        </table>
+
+        <h2>Top 5 Predictors (Logistic Coefficients)</h2>
+        <table>
+            <tr><th>Feature</th><th>Coef</th><th>Interpretation</th></tr>
+            <tr><td>Avg Price</td><td style="color: #dc2626;">-21.44</td><td>Market signals before bankruptcy</td></tr>
+            <tr><td>End Price</td><td style="color: #dc2626;">-15.96</td><td>Current viability sentiment</td></tr>
+            <tr><td>Quick Ratio</td><td style="color: #ea580c;">-4.64</td><td>Survivorship bias</td></tr>
+            <tr><td>Current Ratio</td><td style="color: #16a34a;">+2.66</td><td>Complex interactions</td></tr>
+            <tr><td>ROA</td><td style="color: #dc2626;">-2.59</td><td>Lower profitability risk</td></tr>
+        </table>
+
+        <h2>KNN Complete Failure</h2>
+        <div class="box warning-box">
+            <div class="stat-grid">
+                <div class="stat-card" style="border: 1px solid #16a34a;">
+                    <div class="stat-label">Misclass</div>
+                    <div class="stat-value" style="color: #16a34a; font-size: 13px;">0.12%</div>
+                </div>
+                <div class="stat-card" style="border: 1px solid #dc2626;">
+                    <div class="stat-label">AUC</div>
+                    <div class="stat-value" style="color: #dc2626; font-size: 13px;">0.5884</div>
+                </div>
+                <div class="stat-card" style="border: 1px solid #dc2626;">
+                    <div class="stat-label">Recall</div>
+                    <div class="stat-value" style="color: #dc2626; font-size: 13px;">0%</div>
+                </div>
+            </div>
+            <p style="margin: 3px 0 0 0;"><strong>Cause:</strong> 640:1 imbalance → K=11 all non-bankrupt → predicted all "No Default" → 99.88% accuracy but useless</p>
+        </div>
+
+        <h2>Risk Decile Analysis</h2>
+        <table>
+            <tr><th>Decile</th><th>Obs</th><th>Bankruptcies</th><th>Rate</th><th>Cumulative</th></tr>
+            <tr style="background: #fef2f2;"><td>10</td><td>36,863</td><td>273</td><td>0.74%</td><td>63.9%</td></tr>
+            <tr style="background: #fff7ed;"><td>9</td><td>36,863</td><td>85</td><td>0.23%</td><td>83.8%</td></tr>
+            <tr><td>8</td><td>36,863</td><td>32</td><td>0.09%</td><td>91.3%</td></tr>
+            <tr><td>7-1</td><td>221,178</td><td>37</td><td>0.02%</td><td>100%</td></tr>
+        </table>
+        <p><strong>KS: 0.6442</strong> (threshold: 0.40) | <strong>Efficiency:</strong> Top 2 deciles = 83.8% capture = 4.2:1 | <strong>Cost-benefit:</strong> $73.7M monitoring, $89.5M prevention = $15.8M net</p>
+
+        <h2>Stability Across Regimes</h2>
+        <table>
+            <tr><th>Period</th><th>Conditions</th><th>AUC</th></tr>
+            <tr><td>1991-1999</td><td>Expansion</td><td>0.8612</td></tr>
+            <tr><td>2000-2002</td><td>Dot-com</td><td>0.8489</td></tr>
+            <tr><td>2008-2009</td><td>Crisis</td><td>0.8423</td></tr>
+            <tr><td>2020</td><td>COVID</td><td>0.8467</td></tr>
+        </table>
+
+        <h2>Feature Categories (42 total, 35 LASSO-selected)</h2>
+        <table>
+            <tr><th>Category</th><th>Count</th><th>Variables</th></tr>
+            <tr><td>Market</td><td>8</td><td>Prices, returns, volatility</td></tr>
+            <tr><td>Liquidity</td><td>5</td><td>Current, quick, cash ratios</td></tr>
+            <tr><td>Profitability</td><td>7</td><td>ROA, ROE, margins</td></tr>
+            <tr><td>Leverage</td><td>6</td><td>Debt-to-equity, market leverage</td></tr>
+            <tr><td>Efficiency</td><td>4</td><td>Turnover ratios</td></tr>
+            <tr><td>Size</td><td>12</td><td>Assets, market cap, tangibility</td></tr>
+        </table>
+    </div>
+
+    <!-- PAGE 2 -->
+    <div class="page page-break">
+        <h1>Feature Importance & Economic Logic</h1>
+        
+        <h2>Why Market Signals Dominate (8-10× coefficients)</h2>
+        <p>Market variables exceed accounting because: (1) continuous vs quarterly updates, (2) forward vs historical, (3) private information access.</p>
+
+        <h3>Market-Based (Strongest)</h3>
+        <p><strong>Vars:</strong> avg_price, price_end, excess_return, volatility. <strong>Logic:</strong> Prices aggregate all info. Market signals distress months before bankruptcy.</p>
+
+        <h3>Liquidity Ratios</h3>
+        <p><strong>Vars:</strong> quick, current, cash ratios. <strong>Logic:</strong> Short-term inability triggers bankruptcy, creates refinancing risk.</p>
+
+        <h3>Profitability</h3>
+        <p><strong>Vars:</strong> ROA, ROE, margins. <strong>Logic:</strong> Losses erode equity, reduce debt capacity.</p>
+
+        <h3>Leverage</h3>
+        <p><strong>Vars:</strong> leverage, debt_to_equity. <strong>Logic:</strong> High leverage amplifies distress, triggers covenants.</p>
+
+        <h2>LASSO: 42→35 Features (16.7% reduction, AUC maintained)</h2>
+        <p><strong>Eliminated:</strong> asset_turnover, inventory_turnover, DSO, debt_to_ebitda, interest_coverage, tangibility, working_capital (collinearity, minimal power)</p>
+
+        <h2>Class Imbalance Mitigation (640:1)</h2>
+        <div class="box success-box">
+            <p style="margin: 0;"><strong>Class Weighting (Logistic):</strong> w₁=640, w₀=1. Loss penalizes 640×. Result: 0.8537 vs 0.53 without.</p>
+        </div>
+        <div class="box highlight-box">
+            <p style="margin: 0;"><strong>Tree Ensembles:</strong> scale_pos_weight=640 in XGBoost/LightGBM. RF bootstrap includes minority naturally.</p>
+        </div>
+        <div class="box warning-box">
+            <p style="margin: 0;"><strong>No SMOTE:</strong> Creates unrealistic 42-D firms, violates temporal order, fabricates without info.</p>
+        </div>
+
+        <h2>Data Sources</h2>
+        <p><strong>CRSP:</strong> Daily prices/returns (1964-2020). <strong>COMPUSTAT:</strong> Annual financials. <strong>Bankruptcies:</strong> Ch 7/11, UCLA-LoPucki, CRSP codes 400-490.</p>
+
+        <h2>Hyperparameters</h2>
+        <table>
+            <tr><th>Model</th><th>Parameters</th><th>Method</th></tr>
+            <tr><td>Logistic</td><td>class_weight='balanced'</td><td>Analytical</td></tr>
+            <tr><td>LASSO</td><td>alpha=0.001 (35)</td><td>5-fold CV</td></tr>
+            <tr><td>Ridge</td><td>alpha=1.0</td><td>5-fold CV</td></tr>
+            <tr><td>RF</td><td>n=500, depth=15, leaf=50</td><td>Grid</td></tr>
+            <tr><td>XGBoost</td><td>n=300, depth=6, lr=0.1, wt=640</td><td>Bayesian</td></tr>
+            <tr><td>LightGBM</td><td>n=200, leaves=31, wt=640</td><td>Default</td></tr>
+        </table>
+
+        <h2>Model Risks</h2>
+        <p><strong>Look-ahead:</strong> T-1/T-3 lags. <strong>Survivorship:</strong> CRSP misses small firms. <strong>Regime:</strong> 2005 Act changes. <strong>COVID:</strong> Support delays.</p>
+    </div>
+
+    <!-- PAGE 3 -->
+    <div class="page page-break">
+        <h1>Deployment & Monitoring</h1>
+        
+        <h2>Dual-Model Framework</h2>
+        <div class="box success-box">
+            <p style="margin: 0;"><strong>Primary: XGBoost (0.8724)</strong> - Operational scoring, monthly batch, real-time origination</p>
+        </div>
+        <div class="box highlight-box">
+            <p style="margin: 0;"><strong>Secondary: Logistic (0.8537)</strong> - Regulatory reporting, challenger, explanations</p>
+        </div>
+
+        <h2>Monitoring Framework</h2>
+        <table>
+            <tr><th>Activity</th><th>Frequency</th><th>Metrics</th></tr>
+            <tr><td>Performance</td><td>Quarterly</td><td>AUC, KS, decile capture (12-mo)</td></tr>
+            <tr><td>Drift</td><td>Quarterly</td><td>PSI < 0.25</td></tr>
+            <tr><td>Calibration</td><td>Quarterly</td><td>Predicted vs actual by decile</td></tr>
+            <tr><td>Retraining</td><td>Annual</td><td>3yr recent + 30yr lookback</td></tr>
+            <tr><td>Challenger</td><td>Quarterly</td><td>Test vs production</td></tr>
+            <tr><td>Validation</td><td>Annual</td><td>SR 11-7 compliance</td></tr>
+        </table>
+
+        <h2>Alert Thresholds</h2>
+        <table>
+            <tr><th>Metric</th><th>Warning</th><th>Critical</th><th>Action</th></tr>
+            <tr><td>AUC</td><td>> 2%</td><td>> 5%</td><td>Investigate, retrain</td></tr>
+            <tr><td>PSI</td><td>> 0.10</td><td>> 0.25</td><td>Review distributions</td></tr>
+            <tr><td>Calibration</td><td>> 10%</td><td>> 20%</td><td>Recalibrate</td></tr>
+            <tr><td>Capture</td><td>< 80%</td><td>< 75%</td><td>Review rules</td></tr>
+        </table>
+
+        <h2>Implementation</h2>
+        <p><strong>Requirements:</strong> T-1/T-3 lags, missing data rules, risk-based thresholds, documented overrides, regulatory docs</p>
+        <p><strong>Monthly Batch:</strong> (1) Extract T-1 data, (2) Calculate 42 features, (3) Score with XGBoost, (4) Generate deciles, (5) Flag increases, (6) Distribute reports</p>
+        <p><strong>Real-Time:</strong> (1) Validate data, (2) Score both models, (3) If >1 decile gap → escalate, (4) Use Logistic for explanation</p>
+        <p><strong>Annual Retraining:</strong> Recent 3yr + 30yr lookback. Challenger test 3mo. Document changes.</p>
+
+        <h2>Benchmarks</h2>
+        <div class="stat-grid">
+            <div class="stat-card">
+                <div class="stat-label">Primary AUC</div>
+                <div class="stat-value" style="font-size: 13px;">0.8724</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Capture</div>
+                <div class="stat-value" style="font-size: 13px;">83.8%</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">KS</div>
+                <div class="stat-value" style="font-size: 13px;">0.644</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 4 -->
+    <div class="page page-break">
+        <h1>Key Findings & Validation</h1>
+        
+        <div class="stat-grid">
+            <div class="stat-card" style="border: 2px solid #16a34a;">
+                <div class="stat-value" style="font-size: 13px; color: #16a34a;">+2.2%</div>
+                <div class="stat-label">XGBoost vs Logistic</div>
+            </div>
+            <div class="stat-card" style="border: 2px solid #2563eb;">
+                <div class="stat-value" style="font-size: 13px; color: #2563eb;">8-10×</div>
+                <div class="stat-label">Market vs accounting</div>
+            </div>
+            <div class="stat-card" style="border: 2px solid #7c3aed;">
+                <div class="stat-value" style="font-size: 13px; color: #7c3aed;">4.2:1</div>
+                <div class="stat-label">Efficiency ratio</div>
+            </div>
+        </div>
+
+        <h2>1. Gradient Boosting Superiority</h2>
+        <p>XGBoost/RF outperform logistic by 1.5-2pp. Capture non-linear interactions (leverage × profitability × prices). Confirms Alanis et al. (2022).</p>
+
+        <h2>2. Market Dominance</h2>
+        <p>Price coefficients 8-10× larger than ratios. Market processes continuously, reflects forward expectations, accesses private info.</p>
+
+        <h2>3. LASSO Parsimony</h2>
+        <p>42→35 features maintained AUC. Seven eliminated contributed noise after market/ratio controls.</p>
+
+        <h2>4. KNN Failure</h2>
+        <p>AUC 0.5884 (random: 0.50), 0% recall, 99.88% accuracy. 640:1 → K=11 all non-bankrupt → useless. Distance methods need balancing.</p>
+
+        <h2>5. Risk Concentration</h2>
+        <p>Top 2 deciles: 83.8% capture, KS 0.6442, 4.2:1 efficiency. Top: 0.74% vs bottom: <0.01%. Enables targeted review.</p>
+
+        <h2>Literature Validation</h2>
+        <ul style="font-size: 7.5pt;">
+            <li><strong>Alanis et al. (2022):</strong> Trees beat logistic ✓ (+2.2%)</li>
+            <li><strong>Campbell et al. (2008):</strong> Market dominates ✓ (8-10×)</li>
+            <li><strong>Shumway (2001):</strong> Market data essential ✓</li>
+        </ul>
+
+        <h2>Priorities</h2>
+        <table>
+            <tr><th>Priority</th><th>Action</th><th>Timeline</th></tr>
+            <tr><td>Critical</td><td>Deploy XGBoost monthly batch</td><td>Q1</td></tr>
+            <tr><td>Critical</td><td>Enforce T-1/T-3 lags</td><td>Q1</td></tr>
+            <tr><td>High</td><td>Top 2 decile alerts</td><td>Q2</td></tr>
+            <tr><td>High</td><td>Monitoring dashboard</td><td>Q2</td></tr>
+            <tr><td>Medium</td><td>Real-time origination</td><td>Q3</td></tr>
+            <tr><td>Medium</td><td>Challenger framework</td><td>Q3</td></tr>
+        </table>
+
+        <h2>Future Research</h2>
+        <p>Alternative data (CDS, supply networks, exec turnover). Dynamic time-varying models. Deep learning (LSTM). 2005 Act regime effects.</p>
+    </div>
+
+    <!-- PAGE 5 -->
+    <div class="page page-break">
+        <h1>Conclusion & Recommendations</h1>
+        
+        <h2>Summary</h2>
+        <p>Eight model analysis (1964-2020) demonstrates gradient boosting superiority. Market signals dominate 8-10×. KNN failed with imbalance. Strong concentration (83.8% in top 2 deciles) enables efficient allocation.</p>
+
+        <h2>Model Comparison</h2>
+        <table>
+            <tr><th>Model</th><th>AUC</th><th>Strengths</th><th>Use</th></tr>
+            <tr><td>XGBoost</td><td>0.8724</td><td>Non-linear, best</td><td>Primary</td></tr>
+            <tr><td>RF</td><td>0.8700</td><td>Close, robust</td><td>Alternative</td></tr>
+            <tr><td>Logistic</td><td>0.8537</td><td>Interpretable, 98% RF</td><td>Regulatory</td></tr>
+            <tr><td>LASSO</td><td>0.8542</td><td>Parsimonious</td><td>Simplified</td></tr>
+            <tr style="background: #fef2f2;"><td>KNN</td><td>0.5884</td><td>None</td><td>Unsuitable</td></tr>
+        </table>
+
+        <h2>Final Recommendation</h2>
+        <div style="background: #eff6ff; padding: 6px; border-radius: 3px; border-left: 3px solid #2563eb; margin: 5px 0;">
+            <p style="margin: 0; font-weight: bold;">Deploy XGBoost primary (0.8724) + Logistic secondary (0.8537). Monitor top 2 deciles for 83.8% capture at 4.2:1 efficiency. Quarterly validation (AUC, PSI, calibration). Annual retraining. Champion-challenger + SR 11-7 compliance.</p>
+        </div>
+
+        <h2>Why Dual-Model Works</h2>
+        <p><strong>XGBoost:</strong> Max performance for operations. Non-linear patterns. High-stakes credit monitoring.</p>
+        <p><strong>Logistic:</strong> 98% RF performance with transparency. Regulatory, committees, scenarios. Challenger validation.</p>
+
+        <h2>Success Factors</h2>
+        <ul style="font-size: 7.5pt;">
+            <li><strong>Imbalance:</strong> Class weights + scale_pos_weight essential at 640:1</li>
+            <li><strong>Lags:</strong> T-1/T-3 prevent look-ahead</li>
+            <li><strong>Market data:</strong> 8-10× coefficients, must retain</li>
+            <li><strong>Monitoring:</strong> Quarterly AUC/PSI/calibration</li>
+            <li><strong>Retraining:</strong> Annual with 30yr lookback</li>
+        </ul>
+
+        <h2>Impact</h2>
+        <div class="stat-grid">
+            <div class="stat-card">
+                <div class="stat-label">Annual Benefit</div>
+                <div class="stat-value" style="font-size: 13px; color: #16a34a;">$15.8M</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Capture</div>
+                <div class="stat-value" style="font-size: 13px; color: #2563eb;">358/427</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Efficiency</div>
+                <div class="stat-value" style="font-size: 13px; color: #7c3aed;">4.2:1</div>
+            </div>
+        </div>
+
+        <h2>KNN Lessons</h2>
+        <p>0% recall at 99.88% accuracy shows: (1) Accuracy misleads with imbalance, (2) AUC evaluates properly, (3) Distance methods need weighting. Validates class-weighted logistic + tree ensembles.</p>
+
+        <h2>Academic Contribution</h2>
+        <p>Confirms three decades: gradient boosting captures non-linearities (+2.2%), market signals dominate (8-10×), class imbalance handling separates success from failure. Aligns with Alanis (2022), Campbell (2008), Shumway (2001).</p>
+
+        <h2>Timeline</h2>
+        <p><strong>Q1:</strong> Deploy XGBoost+Logistic, monthly batch, T-1/T-3 lags | <strong>Q2:</strong> Top 2 alerts, monitoring dashboard | <strong>Q3:</strong> Real-time origination, dual validation, disagreement escalation | <strong>Q4:</strong> Annual retrain, challenger test, SR 11-7</p>
+
+        <h2>Governance</h2>
+        <table style="font-size: 7pt;">
+            <tr><th>Frequency</th><th>Activities</th><th>Criteria</th></tr>
+            <tr><td>Monthly</td><td>Batch, deciles, alerts</td><td>100% coverage, <24hr</td></tr>
+            <tr><td>Quarterly</td><td>AUC, PSI, calibration</td><td>>0.85, <0.25, <10%</td></tr>
+            <tr><td>Annual</td><td>Retrain, challenger, validation</td><td>Maintained, SR 11-7</td></tr>
+        </table>
+
+        <div style="background: #f3f4f6; padding: 5px; border-radius: 3px; margin-top: 5px;">
+            <p style="margin: 0; font-size: 7.5pt;"><strong>Final:</strong> Dual framework delivers $15.8M at 4.2:1 efficiency. Quarterly validation + annual retraining ensure sustained performance across regimes.</p>
+        </div>
+
+        <p style="text-align: right; margin-top: 5px; font-size: 7pt; color: #6b7280;">
+            <strong>Period:</strong> 1964-2020 | <strong>Train:</strong> 95,780 | <strong>Test:</strong> 368,630, 427 bankruptcies | <strong>Models:</strong> 8 | <strong>Features:</strong> 42 (35 LASSO)
+        </p>
+    </div>
+
+</body>
+</html>

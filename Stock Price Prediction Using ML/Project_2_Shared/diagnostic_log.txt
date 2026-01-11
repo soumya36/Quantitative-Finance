@@ -1,0 +1,59 @@
+[2025-11-22 01:10:00] ================================================================================
+[2025-11-22 01:10:00] DIAGNOSTIC MODE - Starting execution
+[2025-11-22 01:10:00] ================================================================================
+[2025-11-22 01:10:00] 
+1. Testing imports...
+[2025-11-22 01:10:00]   ✓ pandas imported
+[2025-11-22 01:10:00]   ✓ numpy imported
+[2025-11-22 01:10:01]   ✓ yfinance imported
+[2025-11-22 01:10:01]   ✓ sklearn imported
+[2025-11-22 01:10:01]   ✓ backtrader imported
+[2025-11-22 01:10:01] 
+2. Testing module imports...
+[2025-11-22 01:10:01]   ✓ module1 imported
+[2025-11-22 01:10:01]   ✓ module2 imported
+[2025-11-22 01:10:01]   ✓ module3 imported
+[2025-11-22 01:10:01] 
+3. Testing directory creation...
+[2025-11-22 01:10:01]   ✓ processed_data directory created
+[2025-11-22 01:10:01]   ✓ models directory created
+[2025-11-22 01:10:01]   ✓ backtest_reports directory created
+[2025-11-22 01:10:01] 
+4. Testing data download for small universe (10 tickers)...
+[2025-11-22 01:10:01]    Tickers: ['AAPL', 'MSFT', 'GOOGL', 'AMZN', 'TSLA', 'META', 'NVDA', 'JPM', 'V', 'WMT']
+[2025-11-22 01:10:01] 
+5. Testing single ticker download: AAPL
+[2025-11-22 01:10:02]   ✓ Successfully downloaded 2264 rows for AAPL
+[2025-11-22 01:10:02]     Columns: [('Close', 'AAPL'), ('High', 'AAPL'), ('Low', 'AAPL'), ('Open', 'AAPL'), ('Volume', 'AAPL')]
+[2025-11-22 01:10:02]     Date range: 2015-01-02 00:00:00 to 2023-12-29 00:00:00
+[2025-11-22 01:10:02] 
+6. Testing data processing for AAPL...
+[2025-11-22 01:10:02]   ✗ Data processing FAILED: module 'Mohapatra_SoumyaRanjan_module1' has no attribute 'process_ticker_data'
+[2025-11-22 01:10:02]   Traceback: Traceback (most recent call last):
+  File "/Users/som/Desktop/Georgia Tech/Semester-1/Design & Implementation of Systems/Homework/Interim Project 2/Solution/diagnostic.py", line 136, in <module>
+    processed_file = module1.process_ticker_data(test_ticker, '2015-01-01', '2023-12-31')
+AttributeError: module 'Mohapatra_SoumyaRanjan_module1' has no attribute 'process_ticker_data'
+
+[2025-11-22 01:10:02] 
+7. Testing model training for AAPL...
+[2025-11-22 01:10:02]   ✗ Model training FAILED: name 'processed_file' is not defined
+[2025-11-22 01:10:02]   Traceback: Traceback (most recent call last):
+  File "/Users/som/Desktop/Georgia Tech/Semester-1/Design & Implementation of Systems/Homework/Interim Project 2/Solution/diagnostic.py", line 156, in <module>
+    if processed_file and os.path.exists(processed_file):
+NameError: name 'processed_file' is not defined
+
+[2025-11-22 01:10:02] 
+8. Testing backtesting for AAPL...
+[2025-11-22 01:10:02]   ✗ Backtesting FAILED: name 'processed_file' is not defined
+[2025-11-22 01:10:02]   Traceback: Traceback (most recent call last):
+  File "/Users/som/Desktop/Georgia Tech/Semester-1/Design & Implementation of Systems/Homework/Interim Project 2/Solution/diagnostic.py", line 172, in <module>
+    if processed_file and os.path.exists(processed_file):
+NameError: name 'processed_file' is not defined
+
+[2025-11-22 01:10:02] 
+================================================================================
+[2025-11-22 01:10:02] DIAGNOSTIC COMPLETE
+[2025-11-22 01:10:02] ================================================================================
+[2025-11-22 01:10:02] 
+Please check 'diagnostic_log.txt' for full details
+[2025-11-22 01:10:02] If you see failures above, share that section with me for troubleshooting

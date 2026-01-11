@@ -1,0 +1,99 @@
+ISSUE FOUND: CORRUPTED CSV FILES
+=================================
+
+PROBLEM DIAGNOSED:
+------------------
+Your diagnostic revealed that many CSV files in stock_data/ have corrupted data.
+
+Example from riv.csv:
+- Instead of separate rows with Close prices like: 5.17, 5.16, 5.14...
+- All prices are concatenated into ONE string: 'RIV5.1762553908807565.168413658617459...'
+
+This makes the data impossible to parse as numbers.
+
+ROOT CAUSE:
+-----------
+This typically happens when:
+1. CSV files were improperly exported from a database
+2. Data was corrupted during download/transfer
+3. Wrong delimiter was used (e.g., tab instead of comma)
+
+SOLUTION IMPLEMENTED:
+---------------------
+I've updated the code to:
+1. Detect corrupted files automatically
+2. Skip corrupted files and continue with good ones
+3. Validate that numeric columns contain actual numbers
+4. Only process files with 300+ valid rows
+
+FILES PROVIDED:
+---------------
+1. Mohapatra_SoumyaRanjan_project2_VERBOSE.py (UPDATED)
+   - Now skips corrupted files automatically
+   - Shows progress as it processes
+
+2. validate_csv_files.py (NEW)
+   - Scans all CSV files in stock_data/
+   - Identifies which are good vs corrupted
+   - Creates list of good tickers
+
+WHAT TO DO NOW:
+---------------
+
+STEP 1: Validate your CSV files
+--------------------------------
+Run this to see how many good files you have:
+
+python validate_csv_files.py
+
+This will output:
+- How many files are good
+- How many are corrupted
+- List of good tickers saved to good_tickers.txt
+
+STEP 2: Run the main script (if you have enough good files)
+------------------------------------------------------------
+If you have 200+ good files:
+
+python -u Mohapatra_SoumyaRanjan_project2_VERBOSE.py
+
+The code will:
+- Automatically skip corrupted files
+- Process only good files
+- Show real-time progress
+- Generate results
+
+STEP 3: If too many files are corrupted
+----------------------------------------
+If validate_csv_files.py shows most files are corrupted, you have options:
+
+Option A: Re-download stock data
+- Use a reliable source like Yahoo Finance
+- Ensure proper CSV format
+
+Option B: Fix the CSV files
+- Write a script to parse and fix the concatenated data
+- Split the giant strings back into proper rows
+
+Option C: Use the good files you have
+- If you have 50-100 good files, that's enough
+- Modify MAX_LARGE_UNIVERSE_STOCKS in the config
+
+EXPECTED BEHAVIOR:
+------------------
+When you run the verbose script, you'll see:
+
+[HH:MM:SS] [1/200] Processing AAPL... OK
+[HH:MM:SS] [2/200] Processing RIV... SKIP (corrupted)
+[HH:MM:SS] [3/200] Processing MSFT... OK
+...
+
+Good files will process, corrupted ones will be skipped automatically.
+
+QUICK TEST:
+-----------
+To test with just a few stocks, modify the config in the main file:
+
+MAX_LARGE_UNIVERSE_STOCKS = 20  # Instead of 200
+
+This will process only the first 20 stocks (faster testing).

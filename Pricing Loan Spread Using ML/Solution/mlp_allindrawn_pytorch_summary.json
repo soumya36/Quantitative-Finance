@@ -1,0 +1,29 @@
+{
+    "model": "PyTorch MLP (single hidden layer)",
+    "target": "allindrawn",
+    "features": [
+        "maturity",
+        "facilityamt",
+        "secured_binary",
+        "roa",
+        "debt_to_assets",
+        "current_ratio",
+        "interest_coverage",
+        "asset_turnover"
+    ],
+    "hidden_units_best": 128,
+    "learning_rate_best": 0.1,
+    "activation_best": "sigmoid",
+    "val_mse_best_tuning": 8083.5460205078125,
+    "val_mse_full_train": 4889.369829450335,
+    "test_mse": 6583.7080078125,
+    "test_rmse": 81.14005181051157,
+    "test_mae": 55.61920166015625,
+    "test_r2": 0.019758403301239014,
+    "test_mape": 35.65831756591797,
+    "baseline_mse": 7096.4853515625,
+    "baseline_rmse": 84.24063954863175,
+    "baseline_mae": 63.896026611328125,
+    "n_train": 71375,
+    "n_test": 33965
+}

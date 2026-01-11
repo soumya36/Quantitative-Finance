@@ -1,0 +1,17 @@
+# Data
+data/
+*/data/
+*.csv
+*.parquet
+*.pkl
+*.h5
+*.zip
+*.rar
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.env
+
+# OS
+.DS_Store

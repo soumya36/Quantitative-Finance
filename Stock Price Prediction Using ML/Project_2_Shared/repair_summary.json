@@ -1,0 +1,5510 @@
+{
+  "scanned": 2882,
+  "too_short": [],
+  "non_numeric": [
+    {
+      "ticker": "RHI_DATA",
+      "bad_cols": {
+        "Open": 2,
+        "High": 2,
+        "Low": 2,
+        "Close": 2,
+        "Volume": 2
+      }
+    },
+    {
+      "ticker": "SUI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CNP_DATA",
+      "bad_cols": {
+        "Open": 2,
+        "High": 2,
+        "Low": 2,
+        "Close": 2,
+        "Volume": 2
+      }
+    },
+    {
+      "ticker": "DLTR_DATA",
+      "bad_cols": {
+        "Open": 2,
+        "High": 2,
+        "Low": 2,
+        "Close": 2,
+        "Volume": 2
+      }
+    },
+    {
+      "ticker": "WMS_DATA",
+      "bad_cols": {
+        "Open": 2,
+        "High": 2,
+        "Low": 2,
+        "Close": 2,
+        "Volume": 2
+      }
+    },
+    {
+      "ticker": "UNP",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SEP",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ALL_STOCKS_COMBINED",
+      "bad_cols": {
+        "Open": "missing",
+        "High": "missing",
+        "Low": "missing",
+        "Close": "missing",
+        "Volume": "missing"
+      }
+    },
+    {
+      "ticker": "TSLA_DATA",
+      "bad_cols": {
+        "Open": 2,
+        "High": 2,
+        "Low": 2,
+        "Close": 2,
+        "Volume": 2
+      }
+    },
+    {
+      "ticker": "BKSC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HAS_DATA",
+      "bad_cols": {
+        "Open": 2,
+        "High": 2,
+        "Low": 2,
+        "Close": 2,
+        "Volume": 2
+      }
+    },
+    {
+      "ticker": "TGT_DATA",
+      "bad_cols": {
+        "Open": 2,
+        "High": 2,
+        "Low": 2,
+        "Close": 2,
+        "Volume": 2
+      }
+    },
+    {
+      "ticker": "MIDD",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SYF",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "KTOS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "OHI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "AG",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FCPT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NGVC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CHD",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SLG",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ORG",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "KELYB",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TEN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "DLBL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PCRX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "DRIO",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "INFY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PAHC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MHK",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "IEUS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FTHI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SFST",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CPRX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BSPM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "JLS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BSRR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SQQQ",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MIN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TEO",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "OPY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "DAL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MIY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HASI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CIA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SLF",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SNY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CHE",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HTGC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TG",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "APA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BABA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ARI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "OCFC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "DMO",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SNN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "WK",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FCF",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SXC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "XHR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "IBKR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "XPLR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "K",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SXT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "AFL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "VRTS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ADVM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HLF",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "QAT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "QINC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HBM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CSX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HCI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ECCY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "DGICB",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FFBC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FIX_DATA",
+      "bad_cols": {
+        "Open": 2,
+        "High": 2,
+        "Low": 2,
+        "Close": 2,
+        "Volume": 2
+      }
+    },
+    {
+      "ticker": "CRK",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "EDGW",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "AIT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BMLP",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CPT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FNV",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PGC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MTRN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NMS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SPNS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PFG",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TRUE",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "GEF",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NCLH",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HESM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "RDNT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CTSO",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "GSIT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CSTM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "OPGN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "LXP",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "UTF",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NAP",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "COHR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "EPR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PKW",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BUFF",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BWP",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "DZSI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "IGA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PRGS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NCTY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "RGA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "IVFGC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CTHR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CAPL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MARA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "EGL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HYZD",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ORIG",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CARS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PSF",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "RJF",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "EIG",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "GRX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "IONS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HBAN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "UNH",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "GSK",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TEAM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PRU",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PBYI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "WTS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "EGBN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "GPC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "WTW",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "KEX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SRCE",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "APPF",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "EDD",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "IRS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TROX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NWN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CCIH",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "RDWR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "LMB",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "RDI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "RGR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BBU",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CASS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NTB",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "RUSHA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "IGR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CMPR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NAT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "WMB",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "IFV",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "KLIC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "EQR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NAC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "LYG",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "WKHS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CFBK",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "VALX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "DSWL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ICLR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "KRNT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NTLA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PGP",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NATH",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HCM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "DVA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "LE",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "POST",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ESEA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "AIG",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BCBP",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HBI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PSCH",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FMI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "OI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PTEN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "AHT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "OFG",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TRU",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HAE",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FSTR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HON",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "GENY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "O",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "EFSC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "AB",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "AED",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "VIAV",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FCB",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NWSA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "GLDD",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "AES",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "AU",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MSD",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PSMT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MEI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MBCN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FVC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ATEC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PFBC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HYT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "DLX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "JBK",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "UG",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "WAFD",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "IPCC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "DNP",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FTK",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BOOM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MGA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "KALU",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SCZ",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SSKN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MHN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "XRX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TGT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MGRC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HTD",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "IRWD",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SBI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BANF",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "AAPL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SCL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MKC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ORC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CGO",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "INDU",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "EXAC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "DWTR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "OPK",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TDY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FARM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "INDB",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CDC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "LOMA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ARL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FTGC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "EQFN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FCEF",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ASH",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CHW",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FUN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SMP",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TSEM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "EXLS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TOWN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "WY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FTEK",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "APD",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SMG",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SCCO",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "KFRC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "AER",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FCT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "GRMN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "AGM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "AEE",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MBUU",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HLT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SSRM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NEOG",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MNOV",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SHIP",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MARPS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CGEN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "KTCC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "DLTR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PSCI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CSJ",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TRC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HAS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FND",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "GKOS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TMUS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CPF",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SNFCA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ISHG",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PEN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ANCB",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NCMI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CTRN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "IJT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HIFS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PEY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TEVA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "KST",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "WMT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SIMO",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "LITE",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "RPM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PHI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "RQI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "RRR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PIM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "IGD",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NTAP",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "EQS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HYND",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "LXU",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HIHO",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CAFD",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "RGS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SELF",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CARV",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "GALT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PRSS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PRPH",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "LGND",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "KIM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MDLQ",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "IQI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BAX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PNBK",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "LMT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "KKR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "LPLA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TPVY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NOMD",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CSBR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "KEY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ARES",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BLH",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SKOR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "RIO",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PSC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "QDEL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ALOT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "KEYS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BMY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "UMC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PSA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "GSL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "WYNN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "LILA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "RHI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SYRS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SEAC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CXSE",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "DFVS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "KIO",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "EFX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BCE",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "JSMD",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FLAT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NAOV",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FBNC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NUE",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "GDDY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "RUSHB",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "GIB",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PHK",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "KNSL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ERJ",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "IGF",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CDXS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PIO",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CHCT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "IIM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "RCKY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TNDM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NOK",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "WAB",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NMT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CTSH",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "LTC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CODA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TRVN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "AMRK",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "OFS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TSE",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CWBC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "DWAQ",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FNF",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "DTJ",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FLN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CRL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MU",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TRV",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CPS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "DWLV",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FCA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "L",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "LCNB",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CNCR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "AGX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "OVID",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "AEP",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MRC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ACRS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FBR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "AQB",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CIF",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TKC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "WHLM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "RNMC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FUL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "THO",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BANR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "RYAM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FYX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "XENE",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SVVC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "STNG",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "KALA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NEWT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "XT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ORA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "STLY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SAP",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TEI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ASML",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BAND",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TFSL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "XRM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ADMA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HFWA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "JNJ",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MGPI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SCMP",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BZUN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TV",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "WM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CHT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MFG",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SOL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "DOV",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FTI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "AOSL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "HTFA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CIG",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "UE",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "Z",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MERC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "STWD",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "M",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ACRE",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NWPX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "LMAT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "TPH",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FMK",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "FLO",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "AIR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CWAY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CLWT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "RYTM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "URGN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PDBC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PUMP",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PDI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PGR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SNDR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "GDS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "IVTY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "WAT",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PEZ",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "IMAX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "IMOS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "GJO",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "IEX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BUI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BTZ",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BBGI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "LIVN",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "QQEW",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CHNR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "JAGX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "CHMI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "LRCX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "APPS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "REX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PLXS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NUS",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NWL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "UAA",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PERY",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "EDF",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "KWEB",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SRAX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BLK",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "BMO",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "NXC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "SPXX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "OLLI",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "PPL",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "GSM",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ANTH",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ARDC",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "ARGX",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MTDR",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    },
+    {
+      "ticker": "MBFIP",
+      "bad_cols": {
+        "Open": 1,
+        "High": 1,
+        "Low": 1,
+        "Close": 1,
+        "Volume": 1
+      }
+    }
+  ],
+  "re_downloaded": [
+    "SUI",
+    "UNP",
+    "SEP",
+    "BKSC",
+    "MIDD",
+    "SYF",
+    "KTOS",
+    "OHI",
+    "AG",
+    "FCPT",
+    "NGVC",
+    "CHD",
+    "SLG",
+    "ORG",
+    "KELYB",
+    "TEN",
+    "DLBL",
+    "PCRX",
+    "DRIO",
+    "INFY",
+    "PAHC",
+    "MHK",
+    "IEUS",
+    "FTHI",
+    "SFST",
+    "CPRX",
+    "BSPM",
+    "JLS",
+    "BSRR",
+    "SQQQ",
+    "MIN",
+    "TEO",
+    "OPY",
+    "DAL",
+    "MIY",
+    "HASI",
+    "CIA",
+    "SLF",
+    "SNY",
+    "CHE",
+    "HTGC",
+    "TG",
+    "APA",
+    "BABA",
+    "ARI",
+    "OCFC",
+    "DMO",
+    "SNN",
+    "WK",
+    "FCF",
+    "SXC",
+    "XHR",
+    "IBKR",
+    "XPLR",
+    "K",
+    "SXT",
+    "AFL",
+    "VRTS",
+    "ADVM",
+    "HLF",
+    "QAT",
+    "QINC",
+    "HBM",
+    "CSX",
+    "HCI",
+    "ECCY",
+    "DGICB",
+    "FFBC",
+    "CRK",
+    "EDGW",
+    "AIT",
+    "BMLP",
+    "CPT",
+    "FNV",
+    "PGC",
+    "MTRN",
+    "NMS",
+    "SPNS",
+    "PFG",
+    "TRUE",
+    "GEF",
+    "NCLH",
+    "HESM",
+    "RDNT",
+    "CTSO",
+    "GSIT",
+    "CSTM",
+    "OPGN",
+    "LXP",
+    "UTF",
+    "NAP",
+    "COHR",
+    "EPR",
+    "PKW",
+    "BUFF",
+    "BWP",
+    "DZSI",
+    "IGA",
+    "PRGS",
+    "NCTY",
+    "RGA",
+    "IVFGC",
+    "CTHR",
+    "CAPL",
+    "MARA",
+    "EGL",
+    "HYZD",
+    "ORIG",
+    "CARS",
+    "PSF",
+    "RJF",
+    "EIG",
+    "GRX",
+    "IONS",
+    "HBAN",
+    "UNH",
+    "GSK",
+    "TEAM",
+    "PRU",
+    "PBYI",
+    "WTS",
+    "EGBN",
+    "GPC",
+    "WTW",
+    "KEX",
+    "SRCE",
+    "APPF",
+    "EDD",
+    "IRS",
+    "TROX",
+    "NWN",
+    "CCIH",
+    "RDWR",
+    "LMB",
+    "RDI",
+    "RGR",
+    "BBU",
+    "CASS",
+    "NTB",
+    "RUSHA",
+    "IGR",
+    "CMPR",
+    "NAT",
+    "WMB",
+    "IFV",
+    "KLIC",
+    "EQR",
+    "NAC",
+    "LYG",
+    "WKHS",
+    "CFBK",
+    "VALX",
+    "DSWL",
+    "ICLR",
+    "KRNT",
+    "NTLA",
+    "PGP",
+    "NATH",
+    "HCM",
+    "DVA",
+    "LE",
+    "POST",
+    "ESEA",
+    "AIG",
+    "MA",
+    "BCBP",
+    "HBI",
+    "PSCH",
+    "FMI",
+    "OI",
+    "PTEN",
+    "AHT",
+    "OFG",
+    "TRU",
+    "HAE",
+    "FSTR",
+    "HON",
+    "GENY",
+    "O",
+    "BY",
+    "EFSC",
+    "AB",
+    "AED",
+    "VIAV",
+    "FCB",
+    "NWSA",
+    "GLDD",
+    "AES",
+    "AU",
+    "MSD",
+    "PSMT",
+    "MEI",
+    "MBCN",
+    "FVC",
+    "ATEC",
+    "PFBC",
+    "HYT",
+    "DLX",
+    "JBK",
+    "UG",
+    "WAFD",
+    "IPCC",
+    "DNP",
+    "FTK",
+    "BOOM",
+    "MGA",
+    "KALU",
+    "SCZ",
+    "SSKN",
+    "MHN",
+    "XRX",
+    "TGT",
+    "MGRC",
+    "HTD",
+    "IRWD",
+    "SBI",
+    "BANF",
+    "AAPL",
+    "SCL",
+    "MKC",
+    "ORC",
+    "CGO",
+    "INDU",
+    "EXAC",
+    "DWTR",
+    "OPK",
+    "TDY",
+    "FARM",
+    "INDB",
+    "CDC",
+    "LOMA",
+    "ARL",
+    "FTGC",
+    "EQFN",
+    "FCEF",
+    "ASH",
+    "CHW",
+    "FUN",
+    "SMP",
+    "TSEM",
+    "EXLS",
+    "TOWN",
+    "WY",
+    "FTEK",
+    "APD",
+    "SMG",
+    "SCCO",
+    "KFRC",
+    "AER",
+    "FCT",
+    "GRMN",
+    "AGM",
+    "AEE",
+    "MBUU",
+    "BX",
+    "HLT",
+    "SSRM",
+    "NEOG",
+    "MNOV",
+    "SHIP",
+    "MARPS",
+    "CGEN",
+    "KTCC",
+    "DLTR",
+    "PSCI",
+    "CSJ",
+    "TRC",
+    "HAS",
+    "FND",
+    "GKOS",
+    "TMUS",
+    "CPF",
+    "SNFCA",
+    "ISHG",
+    "PEN",
+    "ANCB",
+    "NCMI",
+    "CTRN",
+    "IJT",
+    "HIFS",
+    "PEY",
+    "TEVA",
+    "KST",
+    "WMT",
+    "SIMO",
+    "LITE",
+    "RPM",
+    "PHI",
+    "RQI",
+    "RRR",
+    "PIM",
+    "IGD",
+    "NTAP",
+    "EQS",
+    "HYND",
+    "LXU",
+    "HIHO",
+    "CAFD",
+    "RGS",
+    "SELF",
+    "CARV",
+    "GALT",
+    "PRSS",
+    "PRPH",
+    "LGND",
+    "KIM",
+    "MDLQ",
+    "IQI",
+    "BAX",
+    "PNBK",
+    "LMT",
+    "KKR",
+    "LPLA",
+    "TPVY",
+    "NOMD",
+    "CSBR",
+    "KEY",
+    "ARES",
+    "BLH",
+    "SKOR",
+    "RIO",
+    "PSC",
+    "QDEL",
+    "ALOT",
+    "KEYS",
+    "BMY",
+    "UMC",
+    "PSA",
+    "GSL",
+    "WYNN",
+    "LILA",
+    "RHI",
+    "SYRS",
+    "SEAC",
+    "CXSE",
+    "DFVS",
+    "KIO",
+    "EFX",
+    "BCE",
+    "JSMD",
+    "FLAT",
+    "NAOV",
+    "FBNC",
+    "NUE",
+    "GDDY",
+    "RUSHB",
+    "GIB",
+    "PHK",
+    "KNSL",
+    "ERJ",
+    "IGF",
+    "CDXS",
+    "PIO",
+    "CHCT",
+    "IIM",
+    "RCKY",
+    "TNDM",
+    "NOK",
+    "WAB",
+    "NMT",
+    "CTSH",
+    "LTC",
+    "CODA",
+    "TRVN",
+    "AMRK",
+    "OFS",
+    "TSE",
+    "CWBC",
+    "DWAQ",
+    "FNF",
+    "DTJ",
+    "FLN",
+    "CRL",
+    "MU",
+    "TRV",
+    "CPS",
+    "DWLV",
+    "FCA",
+    "L",
+    "LCNB",
+    "CNCR",
+    "AGX",
+    "OVID",
+    "AEP",
+    "MRC",
+    "CI",
+    "ACRS",
+    "FBR",
+    "AQB",
+    "CIF",
+    "TKC",
+    "WHLM",
+    "RNMC",
+    "FUL",
+    "THO",
+    "BANR",
+    "RYAM",
+    "FYX",
+    "XENE",
+    "SVVC",
+    "STNG",
+    "KALA",
+    "NEWT",
+    "XT",
+    "ORA",
+    "STLY",
+    "SAP",
+    "TEI",
+    "ASML",
+    "BAND",
+    "TFSL",
+    "XRM",
+    "ADMA",
+    "HFWA",
+    "JNJ",
+    "MGPI",
+    "SCMP",
+    "BZUN",
+    "TV",
+    "WM",
+    "CHT",
+    "MFG",
+    "SOL",
+    "DOV",
+    "FTI",
+    "AOSL",
+    "HTFA",
+    "CIG",
+    "UE",
+    "Z",
+    "MERC",
+    "STWD",
+    "BL",
+    "M",
+    "ACRE",
+    "NWPX",
+    "LMAT",
+    "TPH",
+    "FMK",
+    "FLO",
+    "AIR",
+    "MT",
+    "CWAY",
+    "CLWT",
+    "RYTM",
+    "URGN",
+    "PDBC",
+    "MC",
+    "PUMP",
+    "PDI",
+    "PGR",
+    "SNDR",
+    "GDS",
+    "IVTY",
+    "WAT",
+    "PEZ",
+    "IMAX",
+    "IMOS",
+    "GJO",
+    "IEX",
+    "BUI",
+    "BTZ",
+    "BBGI",
+    "LIVN",
+    "QQEW",
+    "CHNR",
+    "JAGX",
+    "CHMI",
+    "LRCX",
+    "APPS",
+    "REX",
+    "PLXS",
+    "NUS",
+    "NWL",
+    "UAA",
+    "PERY",
+    "EDF",
+    "KWEB",
+    "SRAX",
+    "BLK",
+    "BMO",
+    "NXC",
+    "SPXX",
+    "OLLI",
+    "PPL",
+    "GSM",
+    "ANTH",
+    "ARDC",
+    "ARGX",
+    "MTDR",
+    "MBFIP"
+  ],
+  "failed_redownload": [
+    "RHI_DATA",
+    "CNP_DATA",
+    "DLTR_DATA",
+    "WMS_DATA",
+    "ALL_STOCKS_COMBINED",
+    "TSLA_DATA",
+    "HAS_DATA",
+    "TGT_DATA",
+    "FIX_DATA"
+  ]
+}
